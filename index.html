@@ -694,6 +694,16 @@
         white-space: nowrap;
       }
 
+      a.browser-url {
+        text-decoration: none;
+        transition: background 150ms ease, color 150ms ease;
+      }
+
+      a.browser-url:hover {
+        background: rgba(255,255,255,0.14);
+        color: var(--heading);
+      }
+
       .screen-stat-wrap {
         display: flex;
         flex-direction: column;
@@ -1314,7 +1324,7 @@
         </div>
 
         <div class="portfolio-grid">
-          <!-- Card 1 -->
+          <!-- Card 1: Casa da Mininha (Live Client Site) -->
           <div class="t-tilt">
             <article class="project-card t-tilt-card">
               <div class="project-screen">
@@ -1322,7 +1332,10 @@
                   <div class="browser-dot"></div>
                   <div class="browser-dot"></div>
                   <div class="browser-dot"></div>
-                  <div class="browser-url">casadamininha.com</div>
+                  <a href="https://casadamininha.com" target="_blank" rel="noopener noreferrer" class="browser-url" style="display: flex; align-items: center; justify-content: space-between;" title="Visitar casadamininha.com">
+                    <span>casadamininha.com</span>
+                    <span style="opacity: 0.7; font-size: 0.85em; margin-left: 0.35rem;">↗</span>
+                  </a>
                 </div>
                 <div class="screen-stat-wrap" style="height: 100%; padding: 0;">
                   <img src="https://i.postimg.cc/5N6FBr2v/logomini.png" alt="Casa da Mininha website preview" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0.75rem;">
@@ -1330,7 +1343,12 @@
               </div>
               <div class="project-body">
                 <span class="project-category">Turismo & Hospitalidade</span>
-                <h3 class="project-name">Casa da Mininha</h3>
+                <h3 class="project-name">
+                  <a href="https://casadamininha.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">
+                    Casa da Mininha
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.6;"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                  </a>
+                </h3>
                 <p class="project-desc">Website de alojamento local para casa de férias histórica em Ponte da Barca, com tours virtuais, reserva direta e integração com Airbnb/Booking.</p>
                 <div class="project-tags">
                   <span class="tag-pill">React</span>
@@ -1338,13 +1356,53 @@
                   <span class="tag-pill">Netlify</span>
                   <span class="tag-pill">Playfair Display</span>
                   <span class="tag-pill">Schema.org LodgingBusiness</span>
+                  <a href="https://casadamininha.com" target="_blank" rel="noopener noreferrer" class="tag-pill" style="color: #5ab9fc; border-color: rgba(90, 185, 252, 0.3); background: rgba(90, 185, 252, 0.08); text-decoration: none;">Visitar Site ↗</a>
                 </div>
               </div>
               <div class="t-tilt-glare" aria-hidden="true"></div>
             </article>
           </div>
 
-          <!-- Card 2 -->
+          <!-- Card 2: Vertex Studio (Live Client Site) -->
+          <div class="t-tilt">
+            <article class="project-card t-tilt-card">
+              <div class="project-screen">
+                <div class="browser-bar">
+                  <div class="browser-dot"></div>
+                  <div class="browser-dot"></div>
+                  <div class="browser-dot"></div>
+                  <a href="https://vertexgym.vercel.app" target="_blank" rel="noopener noreferrer" class="browser-url" style="display: flex; align-items: center; justify-content: space-between;" title="Visitar vertexgym.vercel.app">
+                    <span>vertexgym.vercel.app</span>
+                    <span style="opacity: 0.7; font-size: 0.85em; margin-left: 0.35rem;">↗</span>
+                  </a>
+                </div>
+                <div class="screen-stat-wrap" style="height: 100%; padding: 0;">
+                  <img src="/vertex-studio-preview.jpg" onerror="this.src='https://vertexgym.vercel.app/studio/studio-2.jpg'" alt="Vertex Studio website preview" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0.75rem;">
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">Saúde, Fitness & Treino Personalizado</span>
+                <h3 class="project-name">
+                  <a href="https://vertexgym.vercel.app" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">
+                    Vertex Studio
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.6;"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                  </a>
+                </h3>
+                <p class="project-desc">Website institucional e motor de captação para estúdio de treino em Lanhelas (Caminha), com marcação de treinos via WhatsApp, horários e SEO local.</p>
+                <div class="project-tags">
+                  <span class="tag-pill">React</span>
+                  <span class="tag-pill">Tailwind CSS</span>
+                  <span class="tag-pill">Vercel</span>
+                  <span class="tag-pill">WhatsApp API</span>
+                  <span class="tag-pill">Schema.org HealthClub</span>
+                  <a href="https://vertexgym.vercel.app" target="_blank" rel="noopener noreferrer" class="tag-pill" style="color: #5ab9fc; border-color: rgba(90, 185, 252, 0.3); background: rgba(90, 185, 252, 0.08); text-decoration: none;">Visitar Site ↗</a>
+                </div>
+              </div>
+              <div class="t-tilt-glare" aria-hidden="true"></div>
+            </article>
+          </div>
+
+          <!-- Card 3: KRONOS AI -->
           <div class="t-tilt">
             <article class="project-card t-tilt-card">
               <div class="project-screen">
@@ -1373,7 +1431,7 @@
             </article>
           </div>
 
-          <!-- Card 3 -->
+          <!-- Card 4: VELA Capital -->
           <div class="t-tilt">
             <article class="project-card t-tilt-card">
               <div class="project-screen">
@@ -1402,7 +1460,7 @@
             </article>
           </div>
 
-          <!-- Card 4 -->
+          <!-- Card 5: URBAN Architecture -->
           <div class="t-tilt">
             <article class="project-card t-tilt-card">
               <div class="project-screen">
@@ -1425,6 +1483,35 @@
                   <span class="tag-pill">Editorial Minimal</span>
                   <span class="tag-pill">CMS Headless</span>
                   <span class="tag-pill">Micro-interações</span>
+                </div>
+              </div>
+              <div class="t-tilt-glare" aria-hidden="true"></div>
+            </article>
+          </div>
+
+          <!-- Card 6: AURA Living -->
+          <div class="t-tilt">
+            <article class="project-card t-tilt-card">
+              <div class="project-screen">
+                <div class="browser-bar">
+                  <div class="browser-dot"></div>
+                  <div class="browser-dot"></div>
+                  <div class="browser-dot"></div>
+                  <div class="browser-url">auraliving.design</div>
+                </div>
+                <div class="screen-stat-wrap">
+                  <div class="screen-stat">+185%</div>
+                  <div class="screen-stat-label">Taxa de Conversão no Checkout</div>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">E-Commerce de Luxo & Mobiliário</span>
+                <h3 class="project-name">AURA Living</h3>
+                <p class="project-desc">Loja online com catálogo imersivo, checkout em 1 passo e visualização 3D de produtos para um estúdio de arquitetura nórdico.</p>
+                <div class="project-tags">
+                  <span class="tag-pill">Headless Shopify</span>
+                  <span class="tag-pill">WebGL 3D</span>
+                  <span class="tag-pill">Lighthouse 99</span>
                 </div>
               </div>
               <div class="t-tilt-glare" aria-hidden="true"></div>
