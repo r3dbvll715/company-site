@@ -57,6 +57,21 @@ export const SERVICES: Service[] = [
 
 export const PROJECTS: Project[] = [
   {
+    id: 'casa-da-mininha',
+    title: 'Casa da Mininha',
+    client: 'Casa da Mininha (Ponte da Barca)',
+    category: 'Web App',
+    summary: 'Website de alojamento local para casa de férias histórica em Ponte da Barca, com tours virtuais, reserva direta por WhatsApp e integração de canais.',
+    impact: 'Aumento de +210% em reservas diretas sem comissões de plataformas intermediárias.',
+    tags: ['React', 'TypeScript', 'Vercel', 'Playfair Display', 'Schema.org LodgingBusiness'],
+    image: 'https://i.postimg.cc/5N6FBr2v/logomini.png',
+    metrics: [
+      { label: 'Reservas Diretas', value: '+210%' },
+      { label: 'Google Lighthouse', value: '100/100' },
+    ],
+    featured: true,
+  },
+  {
     id: 'strata-analytics',
     title: 'Strata Cloud Engine',
     client: 'Strata FinTech Inc.',
